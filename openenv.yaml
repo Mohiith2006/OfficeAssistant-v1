@@ -1,0 +1,7 @@
+name: "OfficeAssistant-v1"
+version: "1.0.0"
+description: "A real-world office simulation for RL agents featuring triage, scheduling, and data cleanup."
+entry_point: "env:OfficeAssistantEnv"
+observation_schema: "schema:OfficeObservation"
+action_schema: "schema:OfficeAction"
+tags: ["openenv", "productivity", "office-assistant"]
