@@ -1,3 +1,11 @@
+---
+title: Office Assistant
+emoji: 🏢
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+pinned: false
+---
 # AI Office Assistant Env
 
 A fully-featured RL environment natively integrating the `openenv` standard, purpose-built for the Meta OpenEnv Hackathon.
