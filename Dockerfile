@@ -9,7 +9,7 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 RUN pip install fastapi uvicorn
-RUN echo '#!/bin/bash\npython server/app.py' > /usr/local/bin/openenv && chmod +x /usr/local/bin/openenv
+RUN echo '#!/bin/bash\npython inference.py &\nexec python server/app.py' > /usr/local/bin/openenv && chmod +x /usr/local/bin/openenv
 
 # Copy source code
 COPY . .
