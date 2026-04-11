@@ -8,6 +8,11 @@ from env import OfficeAssistantEnv
 app = FastAPI()
 environment = OfficeAssistantEnv()
 
+@app.get("/")
+def read_root():
+    return {"status": "ok", "message": "OfficeAssistant Environment is running"}
+
+
 @app.post("/reset")
 def reset():
     obs_dict = environment.reset()
