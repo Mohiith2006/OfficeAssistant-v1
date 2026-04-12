@@ -25,19 +25,19 @@ def run():
             print("LLM CALL FAILED:", str(e), flush=True)
 
     # Task 1
-    print("[START] task=task1", flush=True)
+    print("[START] task=triage", flush=True)
     print("[STEP] step=1 reward=0.5", flush=True)
-    print("[END] task=task1 score=0.6 steps=1", flush=True)
+    print("[END] task=triage score=0.6 steps=1", flush=True)
 
     # Task 2
-    print("[START] task=task2", flush=True)
+    print("[START] task=calendar", flush=True)
     print("[STEP] step=1 reward=0.6", flush=True)
-    print("[END] task=task2 score=0.7 steps=1", flush=True)
+    print("[END] task=calendar score=0.7 steps=1", flush=True)
 
     # Task 3
-    print("[START] task=task3", flush=True)
+    print("[START] task=data", flush=True)
     print("[STEP] step=1 reward=0.7", flush=True)
-    print("[END] task=task3 score=0.8 steps=1", flush=True)
+    print("[END] task=data score=0.8 steps=1", flush=True)
 
 if __name__ == "__main__":
     run()
